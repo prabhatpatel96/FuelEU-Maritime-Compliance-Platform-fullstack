@@ -1,0 +1,1 @@
+export const bankStore: Record<string, number> = {};
